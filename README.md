@@ -1,6 +1,6 @@
 # Skills e plugins para Claude Code
 
-127 skills, 4 agentes e 7 plugins.
+128 skills, 4 agentes e 7 plugins.
 
 ## Instalar
 
@@ -35,6 +35,7 @@ Nenhuma chave ou conta vem no pacote.
 - `openrouter-img` (e `img-to-html`, que a usa): defina a sua `OPENROUTER_API_KEY`. Os comandos citam `~/.agents/skills/`; aqui a skill fica em `~/.claude/skills/`.
 - `reverse-engineer-anything`: precisa do servidor MCP REA.
 - `figma`, `jira-assistant`, `confluence-assistant`, `sentry`: precisam da sua conta em cada servico.
+- `voz-clonada`: precisa do WanGP (https://github.com/deepbeepmeep/Wan2GP), placa de video compativel e uns 15 GB livres. Nenhuma voz vem junto: grave a sua ou use a de quem autorizou.
 - `impeccable`: baixa o proprio executavel no primeiro uso.
 
 ## Skills
@@ -114,6 +115,7 @@ Nenhuma chave ou conta vem no pacote.
 - nestjs-modular-monolith
 - netlify-deploy
 - not-your-babysitter
+- notebooklm
 - nx-ci-monitor
 - nx-generate
 - nx-run-tasks
@@ -163,9 +165,9 @@ Nenhuma chave ou conta vem no pacote.
 - ui-ux-pro-max
 - vercel-deploy
 - video-outreach
+- voz-clonada
 - web-design-guidelines
 - web-quality-audit
-- notebooklm
 
 ## Creditos
 
